@@ -1,16 +1,64 @@
 # React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+# ShopEase Frontend
 
-Currently, two official plugins are available:
+Full-featured e-commerce web app built with React + Vite.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🔗 Live App
+https://shopease-frontend-git-main-adarsh-prasads-projects-a487a279.vercel.app
 
-## React Compiler
+## Tech Stack
+- React 18 + Vite
+- React Router DOM
+- Axios
+- Context API (Auth + Cart)
+- react-hot-toast
+- Lucide React icons
+- Deployed on Vercel
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Features
+- 🛍️ Product listing with search, filter & sort
+- 🔐 User authentication (register/login)
+- 🛒 Cart management
+- 📦 Order placement & tracking
+- 👑 Admin dashboard with product CRUD & order management
+- 📱 Fully responsive design
 
-## Expanding the Oxlint configuration
+## Project Structure
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+
+VITE_API_URL=https://shopease-backend-79ul.onrender.com/api
+## Local Setup
+```bash
+git clone https://github.com/Adarsheey/shopease-frontend
+cd shopease-frontend
+npm install
+npm run dev
+```
+
+## Pages
+| Route | Description | Access |
+|-------|-------------|--------|
+| / | Home page | Public |
+| /products | Product listing | Public |
+| /products/:id | Product detail | Public |
+| /cart | Shopping cart | Public |
+| /login | Login | Public |
+| /register | Register | Public |
+| /checkout | Checkout | User |
+| /orders | My orders | User |
+| /admin | Admin dashboard | Admin |
+
+## Screenshots
+><img width="1787" height="900" alt="Screenshot 2026-06-26 201906" src="https://github.com/user-attachments/assets/aee1575c-cbd6-4bf2-bcd5-11e7d933d37a" />
+<img width="1877" height="840" alt="Screenshot 2026-06-26 201404" src="https://github.com/user-attachments/assets/08830fb7-105f-4d3b-9525-0fa1086d1b0e" />
+
+
+
+## Built By
+Adarsh — CSE Student, Mar Athanasius College of Engineering
+
+
+
+
+
