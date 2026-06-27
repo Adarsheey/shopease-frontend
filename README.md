@@ -28,6 +28,10 @@ https://shopease-frontend-git-main-adarsh-prasads-projects-a487a279.vercel.app
 
 
 VITE_API_URL=https://shopease-backend-79ul.onrender.com/api
+
+https://shopease-backend-79ul.onrender.com/api/products?limit=4
+to test the backend
+
 ## Local Setup
 ```bash
 git clone https://github.com/Adarsheey/shopease-frontend
